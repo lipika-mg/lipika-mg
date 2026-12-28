@@ -1,18 +1,38 @@
-# Hi there 👋 I'm Lipika M.G.
+<!-- Lavender-themed GitHub profile README -->
 
-### 🎓 B.Sc. Information Technology Student | Aspiring AI/ML Developer
+<div align="center">
+
+# 💜 Hi there, I'm Lipika M.G.
+
+### B.Sc. Information Technology Student | Aspiring AI/ML Developer
+
+*Dream • Learn • Build • Grow*
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-8B70C5?style=flat-square)
+![NLP](https://img.shields.io/badge/NLP-B39DDB?style=flat-square)
+![Flask](https://img.shields.io/badge/Flask-555555?style=flat-square&logo=flask&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+[GitHub](https://github.com/lipika-mg) • [LinkedIn](https://linkedin.com/in/lipika-m-g)
+
+</div>
+
+---
+
+## 👩‍💻 About Me
 
 Welcome to my GitHub profile! I'm a final-year Information Technology student graduating in 2027, interested in Artificial Intelligence, Machine Learning, Natural Language Processing and Python development.
 
 I enjoy building practical applications, exploring emerging technologies and applying programming concepts to real-world problems.
-
-## 👩‍💻 About Me
 
 - 🎓 B.Sc. Information Technology (2024–2027).
 - 🤖 Interested in Artificial Intelligence and Machine Learning.
 - 🐍 Working with Python, SQL and web technologies.
 - 🔍 Exploring NLP, data preprocessing and model evaluation.
 - 💼 AI/ML Internship experience at Nextskill Technologies.
+- 🚀 Completed 6-day Generative AI & Automation training at Nandi Foundation.
 - 🌱 Always eager to learn and develop new technical skills.
 
 ## 🛠️ Technical Skills
@@ -157,6 +177,32 @@ Analytical Thinking | Logical Reasoning | Problem-Solving | Teamwork | Communica
 - Tamil – Fluent
 - French – Basic
 
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=lipika-mg&show_icons=true&theme=catppuccin_latte&hide_border=true&rank_icon=github" alt="Lipika's GitHub statistics" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lipika-mg&layout=compact&theme=catppuccin_latte&hide_border=true" alt="Top programming languages" />
+
+</div>
+
+## 🔥 Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=lipika-mg&theme=catppuccin-latte&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+## 👀 Profile Visitors
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=lipika-mg&label=Profile%20Views&color=B39DDB&style=for-the-badge" alt="Profile visitor counter" />
+
+</div>
+
 ## 📫 Connect With Me
 
 - **GitHub:** [lipika-mg](https://github.com/lipika-mg)
@@ -164,4 +210,12 @@ Analytical Thinking | Logical Reasoning | Problem-Solving | Teamwork | Communica
 
 ---
 
-⭐ Thank you for visiting my profile! Feel free to explore my repositories and projects.
+<div align="center">
+
+### 💜 Thanks for visiting my profile!
+
+*Building my skills, one project at a time.*
+
+⭐ Feel free to explore my repositories and connect with me!
+
+</div>
