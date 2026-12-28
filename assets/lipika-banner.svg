@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbf8ff"/><stop offset=".55" stop-color="#e9ddff"/><stop offset="1" stop-color="#c8a9f5"/></linearGradient>
+ <linearGradient id="orb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b99ae9"/><stop offset="1" stop-color="#7750b8"/></linearGradient>
+</defs>
+<rect width="1600" height="420" rx="28" fill="url(#bg)"/>
+<circle cx="1430" cy="70" r="220" fill="#fff" opacity=".22"/>
+<circle cx="1510" cy="390" r="250" fill="#8c65c8" opacity=".13"/>
+<path d="M0 330 C230 250 330 460 600 350 S980 300 1180 390" fill="none" stroke="#a88bd5" stroke-width="2" opacity=".35"/>
+<g fill="none" stroke="#8d6bc0" stroke-width="3" opacity=".65"><path d="M1050 95h90l35 35h90"/><path d="M1110 210h80l35-35h90"/><path d="M1250 300h70l35-35h110"/><circle cx="1050" cy="95" r="6" fill="#8d6bc0"/><circle cx="1310" cy="130" r="6" fill="#8d6bc0"/><circle cx="1110" cy="210" r="6" fill="#8d6bc0"/><circle cx="1495" cy="265" r="6" fill="#8d6bc0"/></g>
+<g transform="translate(1285 190)">
+ <circle r="105" fill="url(#orb)" opacity=".16"/>
+ <path d="M-5 -72 C-65 -105 -105 -40 -78 5 C-105 60 -48 100 -5 68 C18 88 64 66 58 30 C100 2 78 -62 30 -60 C16 -85 2 -84 -5 -72Z" fill="none" stroke="#7954b5" stroke-width="5"/>
+ <g stroke="#7954b5" stroke-width="3" fill="#f8f3ff"><path d="M-5 -70V65 M-5 -30L-55 -50 M-5 -5L-62 5 M-5 25L-48 48 M-5 -25L45 -52 M-5 5L58 8 M-5 35L40 52"/><circle cx="-55" cy="-50" r="7"/><circle cx="-62" cy="5" r="7"/><circle cx="-48" cy="48" r="7"/><circle cx="45" cy="-52" r="7"/><circle cx="58" cy="8" r="7"/><circle cx="40" cy="52" r="7"/></g>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" fill="#35204f">
+ <text x="105" y="158" font-size="62" font-weight="700" letter-spacing="2">LIPIKA M.G.</text>
+ <rect x="108" y="184" width="520" height="3" rx="2" fill="#8b68bd"/>
+ <text x="108" y="240" font-size="34" font-weight="600">Aspiring AI/ML Developer</text>
+ <text x="110" y="290" font-size="23" fill="#604779">Python  •  Machine Learning  •  NLP</text>
+ <text x="110" y="355" font-size="17" letter-spacing="3" fill="#806b98">LEARN  /  BUILD  /  CREATE</text>
+</g>
+</svg>
